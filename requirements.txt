@@ -1,4 +1,7 @@
-# TODO (both): agree versions and list actual dependencies.
-# Suggested packages: numpy, pandas, scikit-learn.
-# Optional for plots: matplotlib, seaborn.
-# Optional for tests: pytest.
+# Python 3.12. Versions used to run the notebooks
+numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.10.0
+matplotlib==3.6.3
+matplotlib-inline==0.1.7
+ipykernel==7.4.0

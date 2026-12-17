@@ -1,33 +1,31 @@
 # Introduction to AI — Lab 3, Part A
 Alexandria University • Fall 2026 • Due 17 December 2026
 
-This is a TODO-only starter repository for two students. All Python files contain comments only; no algorithm, model, data loader, evaluation or test is implemented. Python is the chosen language (the lab also permits Java/C++).
+There is one notebook per problem: `problem1_regression.ipynb` (complete) and `problem2_music.ipynb` (softmax complete; empty sections for Person B's PCA, K-Means and DBSCAN).
 
 ## Team ownership
 
 | Person | Owns | Deliverables |
 |---|---|---|
-| A | `src/regression/`, `src/music/softmax.py`, `tests/test_person_a.py`, `report/person_a.md` | Four regression variants, softmax, their metrics, sample inference and analysis |
-| B | `src/music/data.py`, `src/music/kmeans.py`, `src/music/dbscan.py`, `src/music/run_clustering.py`, `tests/test_person_b.py`, `report/person_b.md` | Shared stratified split, scale/PCA, two cluster-based classifiers, validation tuning, metrics, inference and analysis |
+| A | `problem1_regression.ipynb`, softmax sections of `problem2_music.ipynb` | Four regression variants, softmax, their metrics, sample inference and analysis |
+| B | PCA, K-Means and DBSCAN sections of `problem2_music.ipynb` | Scale/PCA, two cluster-based classifiers, validation tuning, metrics, inference and analysis |
 | Both | `README.md`, `requirements.txt`, `report/FINAL_REPORT.md`, `results/` | Integration and final report; check all rubric items |
 
-A: begin regression immediately. B: implement the shared music split first, then notify A. A can work on softmax independently once the contract is ready. Both use the same data loader and split (see CONTRACT.md); do not create independent music splits.
+Both must use the same music split (see CONTRACT.md). The notebook makes it following the contract and saves the row IDs to `results/music_split/split_ids.csv`; B should produce the same IDs.
 
 ## Folder layout
 - data/ — local datasets (not supplied in this starter)
-- src/regression/ — house price regression, owned by A
-- src/music/ — shared music data, softmax and clustering
-- tests/ — TODO-only test checklists, to be implemented
+- problem1_regression.ipynb — Problem 1
+- problem2_music.ipynb — Problem 2
 - results/ — outputs produced after completing experiments
-- report/ — each person's write-up and final report assembly
+- report/ — final report assembly
 
 ## Setup (after cloning)
 1. Put the instructor's California housing CSV in data/california_housing.csv (local naming convention).
 2. Obtain GTZAN's features_30_sec.csv and place it in data/features_30_sec.csv. No audio or images needed.
-3. Agree on a Python version and dependency versions; fill requirements.txt, create a virtual environment, and install the dependencies.
-4. Implement your assigned files. Treat the comments as requirements, not already working code.
-5. Agree on and document how to run each experiment from the repository root. Proposed commands to enable: python -m src.regression.run, python -m src.music.softmax, python -m src.music.run_clustering.
-6. Run both students' tests and experiments. Save outputs under results/ and complete the report.
+3. Use Python 3.12 and install the packages in requirements.txt.
+4. Open each notebook from the repository root and choose Run All.
+5. Outputs are saved under results/; complete the report.
 
 ## Git workflow (suggested)
 - Make branches person-a/regression-softmax and person-b/music-clustering.
