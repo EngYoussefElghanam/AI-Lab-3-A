@@ -3,8 +3,8 @@
     "pca_components": 25,
     "clusters": 40,
     "k": 40,
-    "inertia": 11707.692522682362,
-    "pca_explained_variance": 0.9162484950496629,
+    "inertia": 11707.692522682351,
+    "pca_explained_variance": 0.9162484950496631,
     "cluster_genre_mapping": {
       "0": "hiphop",
       "1": "rock",
@@ -51,11 +51,11 @@
   "DBSCAN": {
     "pca_components": 25,
     "clusters": 16,
-    "eps": 3.2010263365042415,
+    "eps": 3.201026336504243,
     "min_samples": 3,
     "noise_fraction": 0.6757142857142857,
     "core_samples": 175,
-    "pca_explained_variance": 0.9162484950496629,
+    "pca_explained_variance": 0.9162484950496631,
     "cluster_genre_mapping": {
       "0": "metal",
       "1": "disco",
