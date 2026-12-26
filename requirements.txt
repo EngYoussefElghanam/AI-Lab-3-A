@@ -1,7 +1,14 @@
-# Python 3.12. Versions used to run the notebooks
-numpy==1.26.4
-pandas==3.0.6
-scikit-learn==1.10.0
-matplotlib==3.6.3
-matplotlib-inline==0.1.7
-ipykernel==7.4.0
+# AI Lab 3 - Part A
+# Recommended: Python 3.10 or 3.11
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+matplotlib>=3.6
+threadpoolctl>=3.1
+ipython>=8.0
+ipykernel>=6.0
+kagglehub
+
+# Common dependencies for regression and visualization
+scipy>=1.10
+seaborn>=0.12

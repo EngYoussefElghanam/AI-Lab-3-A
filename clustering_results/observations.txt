@@ -1,0 +1,9 @@
+K-Means achieved 10.67 percentage points higher test accuracy than DBSCAN.
+K-Means macro F1 = 0.4575; DBSCAN macro F1 = 0.3187.
+DBSCAN found 16 clusters and marked 67.6% of training samples as noise.
+DBSCAN retained 175 core training samples; every test sample is assigned using the nearest of these points.
+K-Means assumes compact centroid-based groups, whereas DBSCAN uses density connectivity and can exclude sparse training points. Genre overlap and class mixing inside clusters can limit majority-label classification. The measured comparison by itself does not establish which mechanism caused the observed difference.
+K-Means: strongest observed class recall was classical (93.3%); lowest was rock (0.0%).
+K-Means: a most frequent off-diagonal error was jazz predicted as country (5 clips).
+DBSCAN: strongest observed class recall was classical (100.0%); lowest was rock (0.0%).
+DBSCAN: a most frequent off-diagonal error was blues predicted as metal (10 clips).

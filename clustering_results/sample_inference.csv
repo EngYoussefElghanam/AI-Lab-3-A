@@ -1,0 +1,11 @@
+row_id,filename,actual_genre,K-Means,DBSCAN
+305,disco.00005.wav,disco,country,disco
+798,pop.00098.wav,pop,pop,pop
+965,rock.00065.wav,rock,metal,metal
+688,metal.00088.wav,metal,country,metal
+557,jazz.00057.wav,jazz,country,disco
+803,reggae.00003.wav,reggae,reggae,reggae
+850,reggae.00050.wav,reggae,hiphop,pop
+748,pop.00048.wav,pop,disco,disco
+147,classical.00047.wav,classical,classical,classical
+447,hiphop.00047.wav,hiphop,hiphop,pop
